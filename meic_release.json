@@ -1,0 +1,10 @@
+{
+  "version": 150,
+  "required": false,
+  "notes": [
+    "Automatic software checks on dashboard use with a 24-hour shared cache.",
+    "Manual check now, release notes and last check time.",
+    "Manual deployment only; back up the database before installation."
+  ],
+  "download_url": ""
+}
