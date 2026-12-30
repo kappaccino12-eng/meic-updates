@@ -1,10 +1,14 @@
 {
-  "version": 150,
+  "version": 154,
   "required": false,
   "notes": [
-    "Automatic software checks on dashboard use with a 24-hour shared cache.",
-    "Manual check now, release notes and last check time.",
-    "Manual deployment only; back up the database before installation."
+    "Simplified five-tab trading desk.",
+    "Expanded earnings and mentions intelligence.",
+    "Automatic historical transcript research.",
+    "Daily opportunity rankings.",
+    "YES and NO probability and pricing comparisons.",
+    "Estimated trading value after fees.",
+    "Research price ceilings and probability sensitivity."
   ],
   "download_url": ""
 }
