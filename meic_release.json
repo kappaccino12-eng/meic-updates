@@ -1,14 +1,14 @@
 {
-  "version": 154,
+  "version": 155,
   "required": false,
   "notes": [
-    "Simplified five-tab trading desk.",
-    "Expanded earnings and mentions intelligence.",
-    "Automatic historical transcript research.",
-    "Daily opportunity rankings.",
-    "YES and NO probability and pricing comparisons.",
-    "Estimated trading value after fees.",
-    "Research price ceilings and probability sensitivity."
+    "Unified Opportunities Center across all core markets.",
+    "Mortgage and earnings mentions rankings retained.",
+    "Expanded weather market coverage.",
+    "TSA daily and weekly market visibility.",
+    "Initial and continuing jobless claims visibility.",
+    "Housing and economic market visibility.",
+    "Remaining probability integration clearly identified."
   ],
   "download_url": ""
 }
