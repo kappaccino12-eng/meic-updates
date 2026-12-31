@@ -1,10 +1,10 @@
 {
-  "version": 156,
+  "version": 157,
   "required": false,
   "notes": [
-    "Daily TSA and claims research probabilities for matching contracts.",
-    "Historical forecast error estimates and seven-day TSA research.",
-    "Unmatched contracts remain unevaluated."
+    "Expanded numeric contract matching and explicit rejection diagnostics.",
+    "Conditional weekly TSA, claims and selected housing and unemployment research probabilities.",
+    "Manual trading only; live validation pending."
   ],
   "download_url": ""
 }
