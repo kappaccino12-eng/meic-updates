@@ -1,14 +1,10 @@
 {
-  "version": 155,
+  "version": 156,
   "required": false,
   "notes": [
-    "Unified Opportunities Center across all core markets.",
-    "Mortgage and earnings mentions rankings retained.",
-    "Expanded weather market coverage.",
-    "TSA daily and weekly market visibility.",
-    "Initial and continuing jobless claims visibility.",
-    "Housing and economic market visibility.",
-    "Remaining probability integration clearly identified."
+    "Daily TSA and claims research probabilities for matching contracts.",
+    "Historical forecast error estimates and seven-day TSA research.",
+    "Unmatched contracts remain unevaluated."
   ],
   "download_url": ""
 }
