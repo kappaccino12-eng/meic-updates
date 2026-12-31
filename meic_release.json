@@ -1,10 +1,10 @@
 {
-  "version": 157,
+  "version": 158,
   "required": false,
   "notes": [
-    "Expanded numeric contract matching and explicit rejection diagnostics.",
-    "Conditional weekly TSA, claims and selected housing and unemployment research probabilities.",
-    "Manual trading only; live validation pending."
+    "Official series settlement source metadata for numeric contract matching.",
+    "Additional mortgage driver research; production forecast unchanged.",
+    "Live verification pending."
   ],
   "download_url": ""
 }
